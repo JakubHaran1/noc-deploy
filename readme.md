@@ -54,7 +54,6 @@ The app is hosted on a free plan, so the API may temporarily limit requests afte
 
  Live Demo
 
-     **Worked version:** https://www.nocturno.click/
      **Repositiorium:** https://github.com/JakubHaran1/NOCTURNO.git
 
 ---
