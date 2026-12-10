@@ -7,7 +7,6 @@
 
  Live Demo
 
-     **Działająca wersja:** https://www.nocturno.click/
      **Repozytorium:** https://github.com/JakubHaran1/NOCTURNO.git
 
 ---
@@ -44,13 +43,8 @@ Technologie
 🧊 NOCTURNO 🧊 ##### ENG
 The app is hosted on a free plan, so the API may temporarily limit requests after heavy usage.
 
-    NOCTURNO app is a platform to creation and finding events. Project was created to practise abilities to
-    design and develop system architecture in Django with JavaScript
-
----
 
  Live Demo
-
      **Repositiorium:** https://github.com/JakubHaran1/NOCTURNO.git
 
 ---
