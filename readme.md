@@ -1,8 +1,5 @@
 🧊 NOCTURNO 🧊 ##### PL
     
-Aplikacja jest hostowana w ramach bezpłatnego planu, więc API może tymczasowo ograniczyć żądania przy intensywnym użytkowaniu.
-
-
     Aplikacja NOCTURNO jest platformą do tworzenia i wyszukiwania spotkań towarzyskich. Projekt powstał w ramach
     samodzielnego rozwijania umiejętności tworzenia, a także wdrożenia architektury oprogramowania.
 
